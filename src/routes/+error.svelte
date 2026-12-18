@@ -4,7 +4,7 @@
 </script>
 
 <svelte:head>
-  <title>Page not found | Covenantal Architecture</title>
+  <title>Page not found | Aletheia Study Center</title>
 </svelte:head>
 
 <div class="min-h-screen bg-parchment flex flex-col items-center justify-center px-6 text-center">
@@ -22,7 +22,7 @@
       href={withBase("/")}
       class="inline-block border border-ochre text-ochre px-6 py-3 text-sm font-semibold rounded-sm no-underline hover:bg-ochre hover:text-parchment transition-colors duration-300"
     >
-      Return to the Covenant Map →
+      Return to the homepage →
     </a>
   </div>
 </div>

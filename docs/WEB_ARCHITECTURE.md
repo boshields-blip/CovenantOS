@@ -7,6 +7,21 @@ Status: Draft | Owner: @boshields-blip | Last updated: 2026-08-01
 > **The Word was restructured on 2026-08-01.** The pillar is now six movements — The Land of the Text, The Language of the Land, Walking the Text, Knowing Your Own Way, The Streams of the Traditions, and Living the Covenant. The Diagnostic Engine and Berean Tool routes are retired. See `docs/WORD_REDESIGN.md` for the full rationale and map.
 
 
+## Front door and writing (added 2026-12)
+
+This update supersedes the earlier "no navigation bar" homepage rule and the "no forms" rule, as follows.
+
+- **Name:** the site is Aletheia Study Center, with the tagline "A path toward covenantal formation." Covenantal Architecture names the Atlas.
+- **Homepage `/`:** a plain landing page with a site header, a short introduction, three entry paths (Read, Walk, Gather), and the latest writing.
+- **The Covenant Map** now lives at `/atlas`. The three pillars keep their routes.
+- **Header:** Writing, The Atlas, Gather, The Room, About.
+- **Writing `/writing`:** markdown posts in `content/writing/`, with front matter (`title`, `date`, `summary`, `draft`, `deeper`), an RSS feed at `/writing/rss.xml`, and "go deeper" links into the Atlas.
+- **Gather `/gather` and The Room `/the-room`:** static pages.
+- **Voice:** the teaching pages speak for Brandon O'Shields. The Room page says the room is open to any neighbor and speaks for no one.
+- **Forms:** still no accounts, forum, or comments. The only exceptions are a newsletter signup and a contact email, both handled by outside services and configured in `src/lib/site.js`. Nothing is stored by this site.
+
+---
+
 ## Canonical role
 
 This document is the canonical interactive web architecture for Covenantal Architecture 2.0. It defines the build target, route ownership, page patterns, tool behaviors, and presentation rules that the build agent should treat as the complete source of truth before any application code is written. The exhaustive route-to-content mapping lives in [`docs/ROUTE_MATRIX.md`](./ROUTE_MATRIX.md).

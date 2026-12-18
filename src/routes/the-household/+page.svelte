@@ -1,4 +1,6 @@
 <script>
+  import SiteHeader from '$lib/SiteHeader.svelte';
+  import SiteFooter from '$lib/SiteFooter.svelte';
   import { onMount } from 'svelte';
   import { withBase } from '$lib/paths';
 
@@ -83,16 +85,18 @@
 </script>
 
 <svelte:head>
-  <title>{title} | Covenantal Architecture</title>
+  <title>{title} | Aletheia Study Center</title>
 </svelte:head>
+
+<SiteHeader />
 
 <div class="min-h-screen bg-parchment px-6 py-8 text-charcoal sm:px-8 lg:px-12">
   <div class="mx-auto flex w-full max-w-4xl flex-col gap-8">
     <a
-      href={withBase("/")}
+      href={withBase("/atlas")}
       class="w-fit text-sm text-slate-covenant no-underline transition-colors duration-300 hover:text-charcoal"
     >
-      ← Covenantal Architecture
+      ← The Atlas
     </a>
 
     {#if showBanner}
@@ -169,3 +173,5 @@
     </section>
   </div>
 </div>
+
+<SiteFooter />

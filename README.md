@@ -6,6 +6,16 @@
 
 ---
 
+## Site name and structure
+
+The site is **Aletheia Study Center: A path toward covenantal formation.** Covenantal Architecture is the name of the Atlas, the guided teaching path inside it. The site has five areas: Writing (`/writing`), The Atlas (`/atlas`, with The Word, The Household, and The Compact), Gather (`/gather`), The Room (`/the-room`), and About (`/about`). The homepage is a plain landing page. The teaching is Brandon O'Shields's own and says what he believes. The room is an open forum, and the site has no comments or accounts. Settings such as the contact email and the newsletter form address live in `src/lib/site.js`.
+
+### Adding a piece of writing
+
+Copy `content/writing/_template.md`, rename it, fill in the title, date, summary, and any "go deeper" links, and remove the `draft: true` line. Drafts show only in the local dev server.
+
+---
+
 ## Covenantal Architecture 2.0
 
 Covenantal Architecture is a guided covenantal atlas: a static, interactive web experience that helps people re-see life through a Hebraic frame. It is embodied, relational, land-aware, and household-centered. The experience is designed to form imagination first, then household life, then public life.

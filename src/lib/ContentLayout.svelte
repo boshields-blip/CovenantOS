@@ -1,5 +1,8 @@
 <script>
   import { withBase } from '$lib/paths';
+  import { site } from '$lib/site';
+  import SiteHeader from '$lib/SiteHeader.svelte';
+  import SiteFooter from '$lib/SiteFooter.svelte';
 
   export let title = '';
   export let module = '';
@@ -9,7 +12,7 @@
   export let nextHref = '';
   export let nextLabel = '';
   export let homeHref = '/';
-  export let homeLabel = 'Covenantal Architecture Home';
+  export let homeLabel = `${site.name} Home`;
 
   $: resolvedModuleHref = withBase(moduleHref);
   $: resolvedPrevHref = withBase(prevHref);
@@ -18,36 +21,19 @@
 </script>
 
 <svelte:head>
-  <title>{title} | Covenantal Architecture</title>
+  <title>{title} | {site.name}</title>
 </svelte:head>
 
 <div class="min-h-screen bg-parchment text-charcoal">
-  <nav class="sticky top-0 z-10 border-b border-ochre/20 bg-parchment/95 backdrop-blur-sm">
-    <div class="mx-auto flex max-w-3xl items-center justify-between px-6 py-3">
-      <div class="flex items-center gap-3 text-sm">
-        <a href={resolvedHomeHref} class="text-slate-covenant no-underline transition-colors hover:text-charcoal">
-          Covenantal Architecture
-        </a>
-        <span class="text-ochre/60">›</span>
-        <a
-          href={resolvedModuleHref}
-          class="text-slate-covenant no-underline transition-colors hover:text-charcoal"
-        >
-          {module}
-        </a>
-        <span class="text-ochre/60">›</span>
-        <span class="text-charcoal">{title}</span>
-      </div>
-      <a
-        href={withBase('/about')}
-        class="text-sm text-slate-covenant no-underline transition-colors hover:text-charcoal"
-      >
-        About the author
-      </a>
-    </div>
-  </nav>
+  <SiteHeader />
 
-  <main class="mx-auto max-w-3xl px-6 py-12">
+  <div class="mx-auto max-w-3xl px-6 pt-6 text-sm text-slate-covenant">
+    <a href={resolvedModuleHref} class="no-underline transition-colors hover:text-charcoal">{module}</a>
+    <span class="text-ochre/60">›</span>
+    <span class="text-charcoal">{title}</span>
+  </div>
+
+  <main class="mx-auto max-w-3xl px-6 py-8">
     <article class="prose-covenant">
       <slot />
     </article>
@@ -89,4 +75,6 @@
       </nav>
     {/if}
   </main>
+
+  <SiteFooter />
 </div>

@@ -5,7 +5,7 @@
 
 <ContentLayout
   title="What I Believe"
-  module="Covenantal Architecture"
+  module="Aletheia Study Center"
   moduleHref="/"
 >
   <Content />
