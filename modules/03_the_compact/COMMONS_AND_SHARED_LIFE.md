@@ -29,7 +29,7 @@ The Hebrew Bible does not use a single word for "the commons," but the concept i
 
 For the household production dimension of this, see [Land and Inheritance](/the-household/land-and-inheritance) and [Agrarian Rhythms](/the-household/agrarian-rhythms).
 
-**The Sabbath as a commons of time.** The Sabbath belongs to everyone — to the household, to the servant, to the stranger, and to the animals (Exodus 20:8–11). No one may buy or sell on the Sabbath; no one may press another to labor. The Sabbath creates a shared commons of rest and worship that cannot be enclosed by the productive class. The wealthy and the poor share the same day.
+**The Sabbath as a commons of time.** The Sabbath belongs to everyone — to the household, to the servant, to the stranger, and to the animals (Exodus 20:8–11). No one may buy or sell on the Sabbath; no one may press another to labor. The Sabbath creates a shared commons of rest and worship that cannot be enclosed by the productive class. The wealthy and the poor share the same day. Jewish believers honor the Sabbath as Torah gives it. Gentile believers aren't bound by that command, though its wisdom holds for everyone. See [How We Read the Law](/the-word/walking-the-text/how-we-read-the-law).
 
 **The Jubilee as a resetting of the commons** (Leviticus 25). Every fiftieth year, land returns to its original family allotment. Debts are released. Persons who have sold themselves into indentured service are freed. The Jubilee is a divinely mandated reset of the distribution of the commons — a recognition that over time, accumulation concentrates land and advantage, and that covenant community requires periodic restoration of access.
 

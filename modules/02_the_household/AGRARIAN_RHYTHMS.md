@@ -52,7 +52,7 @@ Formation disposition: restful confidence.
 
 ## Sabbath as creation's grammar
 
-Sabbath is not a reward for productivity; it is built into creation's design. Weekly Sabbath and land Sabbath (Leviticus 25) teach the same truth: life is sustained by God's order, not by endless human exertion.
+Sabbath is not a reward for productivity; it is built into creation's design. Weekly Sabbath and land Sabbath (Leviticus 25) teach the same truth: life is sustained by God's order, not by endless human exertion. Jewish believers honor the weekly Sabbath under Torah. Gentile believers aren't bound by it, and everyone can learn from its design. See [How We Read the Law](/the-word/walking-the-text/how-we-read-the-law).
 
 Rest is covenantal realism.
 

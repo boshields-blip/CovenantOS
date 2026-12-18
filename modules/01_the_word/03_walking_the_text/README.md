@@ -16,7 +16,7 @@ Walking the text slows that reflex. Before you ask "what does this mean to me," 
 
 ## What this movement gives you
 
-Five things, in order:
+Six things, in order:
 
 1. **[Reading in Context](/the-word/walking-the-text/reading-in-context)** — the handful of questions that reconstruct a passage's world: its genre, its audience, its occasion, the world it assumes, and where it stands in the covenant story.
 
@@ -27,6 +27,8 @@ Five things, in order:
 4. **[The Two and the One](/the-word/walking-the-text/the-two-and-the-one)** — the hardest case of seeing: male and female. The dyadic image, the polarization named and refused, and domination named as the enemy of sight.
 
 5. **[The Sacred and the Secular](/the-word/walking-the-text/the-sacred-and-the-secular)** — the same failure of sight applied to calling: the wall between clergy and laity, the polarization named and refused, and ministry recovered as the whole people's inheritance.
+
+6. **[How We Read the Law](/the-word/walking-the-text/how-we-read-the-law)** — where I stand on Torah: Jewish believers honor it, Gentile believers are not under it, and all of us learn from it.
 
 ## The posture
 

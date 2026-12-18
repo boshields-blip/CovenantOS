@@ -118,6 +118,14 @@ For the lens Covenantal Architecture itself reads from, see [The Household-Coven
 
 ---
 
+## A word about the Reformers
+
+I'm grateful for Luther and Calvin, and I want to honor what they taught and build on it in a healthy way. Both took the structures they received, the church, the household, and the government, and asked how the gospel should live inside them. Luther described three orders: church, household, and civil government. He also wrote a preface to a town's plan for a common chest to care for the poor. Calvin kept reforming. In Geneva he built up the office of deacon to care for the poor, and he supported a fund for French refugees. The Anabaptists answered the same questions differently and withdrew to form communities of their own.
+
+I'm trying to learn from all three: what to receive, what to reform, and where to stand apart. I hold one limit. Reform has to stay creaturely. Households, churches, and neighbors are gifts from God, and any reform that works only by replacing them has gone too far.
+
+---
+
 ## Anabaptist
 
 **Center of gravity:** A visible community of committed disciples living the way of Jesus, marked by peace, simplicity, and separation from the coercive powers of the world.

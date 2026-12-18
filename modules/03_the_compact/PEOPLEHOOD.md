@@ -20,7 +20,7 @@ None of this is nothing. I buy things I've thought about, I hold convictions I'l
 
 The Hebrew word *am* (עַם) appears approximately 1,800 times in the Hebrew Bible. It is the most common word for *people*, *nation*, or *kindred* in the entire text. It almost always refers to a specific, particular, embodied group — not an abstraction.
 
-*Am YHWH* — "the people of YHWH" — is not a generic religious category. It is a designation for a specific community with specific obligations, specific practices, a specific land, a specific history, and a specific future. To be part of *am YHWH* is to be part of a people who were slaves in Egypt, who crossed the sea, who received the Torah at Sinai, who live under covenant blessings and curses, and who are called to embody right-orderedness (*mishpat* and *tzedek*) in the sight of the nations.
+*Am YHWH* — "the people of YHWH" — is not a generic religious category. It is a designation for a specific community with specific obligations, specific practices, a specific land, a specific history, and a specific future. To be part of *am YHWH* is to be part of a people who were slaves in Egypt, who crossed the sea, who received the Torah at Sinai, who live under covenant blessings and curses, and who are called to embody right-orderedness (*mishpat* and *tzedek*) in the sight of the nations. That is Israel's story. Through Jesus, Gentile believers are brought near and made fellow citizens with God's people (Ephesians 2:19) without taking on the Torah, and Jewish believers keep their calling. See [How We Read the Law](/the-word/walking-the-text/how-we-read-the-law).
 
 The *am* is always:
 - **Specific** — a named people in a named place with a named history

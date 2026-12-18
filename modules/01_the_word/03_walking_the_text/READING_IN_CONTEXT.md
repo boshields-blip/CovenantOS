@@ -2,7 +2,7 @@
 
 ---
 
-To read a passage in its context is simply to ask, before anything else: *what was this, to the people who first received it?* Five questions reconstruct that world. You do not need special training to ask them — only the patience to ask them before you rush to application.
+To read a passage in its context is simply to ask, before anything else: *what was this, to the people who first received it?* Five reading questions reconstruct that world. You do not need special training to ask them — only the patience to ask them before you rush to application.
 
 ## 1. What kind of writing is this? *(Genre)*
 
@@ -36,7 +36,7 @@ Reading a passage in its place in the story keeps you from two common errors: tr
 
 ## Holding the five together
 
-You will not run a formal checklist every time you open the Bible, and you do not need to. But holding these five questions in the back of your mind — genre, audience, occasion, assumed world, location in the story — slowly retrains how you read. They become instincts. And once they are instincts, you find you are no longer dropping ancient words into a modern frame, but stepping into the world where those words first came alive.
+You will not run a formal checklist every time you open the Bible, and you do not need to. But holding these five reading questions in the back of your mind — genre, audience, occasion, assumed world, location in the story — slowly retrains how you read. They become instincts. And once they are instincts, you find you are no longer dropping ancient words into a modern frame, but stepping into the world where those words first came alive.
 
 There is a difference between mastering a set of questions and being mastered by them. I have watched it happen with apprentices more times than I can count: a young plumber can memorize five diagnostic categories for a leaking pipe and still flood a house, because the categories were never meant to be applied once and filed away. They are meant to become the way he sees pipe, the instinct he cannot turn off even when he is standing in someone's bathroom off the clock. The five questions here work the same way. The goal is not to pass a test on genre and audience. The goal is to be slowly re-formed until you cannot help but ask them, the way a tradesman cannot help but notice the work.
 
