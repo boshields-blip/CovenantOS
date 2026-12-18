@@ -2,7 +2,7 @@
 
 ---
 
-Seven questions run underneath every life, whether or not we ever say them out loud. Your answers to them are your *way* — the path your imagination actually walks. Here they are asked of your own heart, one at a time. For each: the question, why it matters, some honest things to ask yourself, and the answer that arises from the land of the text — the plumb line, not a slogan.
+Seven questions run underneath every life, whether or not we ever say them out loud. Your answers to them are your *way* — the path your imagination actually walks. Here they are asked of your own heart, one at a time. For each: the question, why it matters, some honest things to ask yourself, and the answer that arises from Scripture, read in its own world and measured against Christ, the plumb line.
 
 Take them slowly. One at a sitting is plenty. Where a question stings or catches, stay with it rather than moving on.
 

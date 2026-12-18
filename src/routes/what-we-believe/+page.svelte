@@ -4,7 +4,7 @@
 </script>
 
 <ContentLayout
-  title="What We Believe"
+  title="What I Believe"
   module="Covenantal Architecture"
   moduleHref="/"
 >

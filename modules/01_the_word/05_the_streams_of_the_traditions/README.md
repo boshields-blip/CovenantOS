@@ -16,7 +16,7 @@ This is why gifts always come first. Not as flattery, but because it is true, an
 
 ## How this connects to the rest of The Word
 
-This movement stands downstream of everything before it. The point of learning to read Scripture in [The Land of the Text](/the-word/the-land-of-the-text) is that the text-in-its-own-world becomes the plumb line — the source the streams all flow from and answer to. And it stands beside [Knowing Your Own Way](/the-word/knowing-your-own-way): as you trace your own convictions there, this map helps you see *which* streams have shaped them, and how.
+This movement stands downstream of everything before it. Learning to read Scripture in [The Land of the Text](/the-word/the-land-of-the-text) is how we come to know Christ, the plumb line, the one every stream flows from and answers to. And it stands beside [Knowing Your Own Way](/the-word/knowing-your-own-way): as you trace your own convictions there, this map helps you see *which* streams have shaped them, and how.
 
 ## How to use it
 

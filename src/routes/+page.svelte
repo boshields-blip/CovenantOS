@@ -86,7 +86,7 @@
       href={withBase('/what-we-believe')}
       class="text-slate-covenant no-underline transition-colors duration-300 hover:text-charcoal"
     >
-      What we believe
+      What I believe
     </a>
     <span class="mx-2 text-ochre/50">·</span>
     <a
