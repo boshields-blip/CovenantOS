@@ -146,3 +146,7 @@ In the Piedmont, this is not a fantasy. The material conditions are present: lan
 - [Land and Inheritance](/the-household/land-and-inheritance)
 - [Household Flow Model](/the-household/household-flow-model)
 - [Hebraic Word Studies — The Compact](/the-compact/hebraic-word-studies)
+
+## Where grace comes in
+
+These are practices for people who are already loved, not conditions for earning love. I fail at them. Some seasons I buy the cheap thing because I'm tired. The gospel is that Christ is patient with us, and we practice a covenant economy slowly, with others, by his Spirit. Take one step, then another, and don't measure your household against someone else's.

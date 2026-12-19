@@ -4,8 +4,8 @@
 </script>
 
 <ContentLayout
-  title="About the Author"
-  module="Covenantal Architecture"
+  title="About"
+  module="Aletheia Study Center"
   moduleHref="/"
 >
   <Content />

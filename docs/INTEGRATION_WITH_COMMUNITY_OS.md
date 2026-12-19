@@ -12,6 +12,8 @@ This document defines the boundary between Covenantal Architecture and Community
 
 ## Covenantal Architecture is informational and formational only
 
+*Update (2026-12): the site now offers a newsletter signup and a contact email, both handled by outside services. It still has no accounts, bookings, listings, or transactional logic.*
+
 Covenantal Architecture is a static, interactive web experience for covenantal formation. It exists to help someone re-see how scripture, household economics, and social life interconnect — through The Word, The Household, and The Compact. Its purpose is to form imagination, not to manage participation.
 
 Covenantal Architecture has no backend, no accounts, no forms, no bookings, no listings, and no transactional logic in its target architecture, and it should stay that way. It does not tell you how to reserve the venue, sign up for a market stall, or coordinate a shared harvest. It tells you why those things matter and what covenantal frame they sit inside.

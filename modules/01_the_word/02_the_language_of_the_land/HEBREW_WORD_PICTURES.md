@@ -6,7 +6,7 @@ Biblical Hebrew is a concrete language. Where we reach for abstractions, it reac
 
 Here are a handful of words. Learn to see the picture inside each, and you will read differently.
 
-> *A note on word studies.* A word does not carry its full root picture every time it is used — language wears smooth with ordinary use, the way "understand" rarely makes you think about standing under something. The pictures below are a real and well-attested way into these words, not a claim that every biblical writer consciously heard the root every time. Treat them as windows, not equations.
+> *A note on word studies.* A word does not carry its full root picture every time it is used — language wears smooth with ordinary use, the way "understand" rarely makes you think about standing under something. The pictures below are a real and well-attested way into these words, not a claim that every biblical writer consciously heard the root every time. These are root meanings and ordinary uses of whole words. They are not readings of the individual Hebrew letters as little pictures, a popular method that scholars of Hebrew don't support. Treat them as windows, not equations.
 
 ## *dabar* — word, thing, matter, deed
 
@@ -18,7 +18,7 @@ One word carries all three: the wind over the waters, the breath in your lungs, 
 
 ## *nephesh* — throat, appetite, living being, "soul"
 
-We translate *nephesh* as "soul" and imagine an immaterial part of us that floats free of the body. But the root picture is the *throat* — the hungering, breathing, thirsting part of a creature. A *nephesh* is a living, needy, appetite-bearing being. When the psalmist says "my *nephesh* thirsts for God," he does not mean a disembodied spirit has a spiritual feeling; he means his whole hungering self longs for God the way a dry throat longs for water. You do not *have* a soul. You *are* a living being, given breath by God.
+We translate *nephesh* as "soul" and imagine an immaterial part of us that floats free of the body. But the root picture is the *throat* — the hungering, breathing, thirsting part of a creature. A *nephesh* is a living, needy, appetite-bearing being. When the psalmist says "my *nephesh* thirsts for God," he does not mean a disembodied spirit has a spiritual feeling; he means his whole hungering self longs for God the way a dry throat longs for water. You are not a spirit trapped inside a body. You are a living being, given breath by God.
 
 ## *kavod* — weight, heaviness, glory
 

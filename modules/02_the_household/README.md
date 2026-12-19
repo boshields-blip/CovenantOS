@@ -47,7 +47,7 @@ The Compact
 
 This pillar is Hebraic, embodied, agrarian, and practical, because that is the only way I know how to teach it. Here, the land teaches before lectures do. Hay fields, pasture rhythms, kitchen gardens, local markets, and household tables in the Piedmont of South Carolina are not illustrations I added later; they are the actual texture of my own life, and this whole pillar grew out of walking it.
 
-Aletheia Farm can be named here as a real, lived instance of this household stewardship. Its operational concerns — venue scheduling, bookings, and event logistics — still belong in CommunityOS rather than in Covenantal Architecture.
+Aletheia Farm can be named here as a real, lived instance of this household stewardship. Bookings, scheduling, and event logistics are handled elsewhere. This site stays focused on teaching.
 
 This is not nostalgia. It is covenantal recovery.
 

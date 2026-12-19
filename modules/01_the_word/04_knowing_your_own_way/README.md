@@ -16,7 +16,7 @@ So the questions are asked in the first person. Not "what is wrong with the mode
 
 ## The plumb line
 
-A mirror needs light, and a path needs a reference point. That reference is [The Land of the Text](/the-word/the-land-of-the-text). The point of learning to read Scripture in its original, covenantal world is that its answers to these seven questions become the plumb line you measure your own instincts against — not a modern opinion, not a tradition's slogan, but the shape of life that arises from the text itself.
+A mirror needs light, and a path needs a reference point. That reference is Christ, the plumb line. Scripture is how we come to know him and be measured by him, and [The Land of the Text](/the-word/the-land-of-the-text) is how we learn to read it well. Its answers to these seven questions are the shape of life that arises from him. They are not a modern opinion or a tradition's slogan, and they are the standard you measure your own instincts against.
 
 ## Two things that have shaped you
 

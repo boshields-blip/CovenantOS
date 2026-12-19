@@ -4,8 +4,8 @@
 </script>
 
 <ContentLayout
-  title="What We Believe"
-  module="Covenantal Architecture"
+  title="What I Believe"
+  module="Aletheia Study Center"
   moduleHref="/"
 >
   <Content />

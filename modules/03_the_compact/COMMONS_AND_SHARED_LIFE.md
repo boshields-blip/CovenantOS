@@ -29,7 +29,7 @@ The Hebrew Bible does not use a single word for "the commons," but the concept i
 
 For the household production dimension of this, see [Land and Inheritance](/the-household/land-and-inheritance) and [Agrarian Rhythms](/the-household/agrarian-rhythms).
 
-**The Sabbath as a commons of time.** The Sabbath belongs to everyone — to the household, to the servant, to the stranger, and to the animals (Exodus 20:8–11). No one may buy or sell on the Sabbath; no one may press another to labor. The Sabbath creates a shared commons of rest and worship that cannot be enclosed by the productive class. The wealthy and the poor share the same day.
+**The Sabbath as a commons of time.** The Sabbath belongs to everyone — to the household, to the servant, to the stranger, and to the animals (Exodus 20:8–11). No one may buy or sell on the Sabbath; no one may press another to labor. The Sabbath creates a shared commons of rest and worship that cannot be enclosed by the productive class. The wealthy and the poor share the same day. Jewish believers honor the Sabbath as Torah gives it. Gentile believers aren't bound by that command, though its wisdom holds for everyone. See [How We Read the Law](/the-word/walking-the-text/how-we-read-the-law).
 
 **The Jubilee as a resetting of the commons** (Leviticus 25). Every fiftieth year, land returns to its original family allotment. Debts are released. Persons who have sold themselves into indentured service are freed. The Jubilee is a divinely mandated reset of the distribution of the commons — a recognition that over time, accumulation concentrates land and advantage, and that covenant community requires periodic restoration of access.
 
@@ -89,3 +89,7 @@ The commons is not state ownership or collective management. Persons retain prop
 Collectivism absorbs the household into the collective. The commons *serves* the household by making the community that households need to flourish. This is the distinction that subsidiarity protects. See [Subsidiarity](/the-compact/subsidiarity) for how the levels interact.
 
 The covenant spirit in which the commons is held is described throughout this pillar — beginning with [Covenant vs. Contract](/the-compact/covenant-vs-contract). Subsidiarity determines which level governs which commons. Covenant determines the spirit in which it is held. The commons is the visible form of both working together in daily life.
+
+## Where Christ is in this
+
+The early church held things in common because the risen Christ had made them one household (Acts 2:42–47; 4:32). Nobody organized it into a program first. I don't think we can build a commons by trying harder either. It grows where people are already united to Jesus and to one another, and where we can stay honest about our own selfishness. Where our sharing falls short, the answer is to go back to him, not to give up on each other.

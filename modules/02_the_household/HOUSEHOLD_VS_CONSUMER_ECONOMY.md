@@ -74,6 +74,10 @@ What habits is your household currently training?
 
 Pick one answer above that stung, and reorder that habit first.
 
+## Where grace comes in
+
+None of this is a test of who is faithful enough. Most of us were formed inside the consumer economy and live inside it today, and many depend on it for work, food, and care. Nobody should be ashamed of that. Christ didn't wait for a better economy before he came near. He meets us in the one we have, and he is the one who reorders our desires over time. The reordering comes by his Spirit, a step at a time.
+
 ## See also
 
 - [Oikonomia](/the-household/oikonomia) — the root recovery of the word and concept that grounds this contrast

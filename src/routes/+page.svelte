@@ -1,108 +1,96 @@
 <script>
-  import { onMount } from 'svelte';
   import { withBase } from '$lib/paths';
+  import { site } from '$lib/site';
+  import { getPosts, formatDate } from '$lib/writing';
+  import SiteHeader from '$lib/SiteHeader.svelte';
+  import SiteFooter from '$lib/SiteFooter.svelte';
+  import NewsletterSignup from '$lib/NewsletterSignup.svelte';
 
-  const hero = {
-    src: withBase('/images/covenant-map-hero.png'),
-    alt: 'A covenant land seen from above — an open Scripture, a household hearth, and a stone city gate joined by a single path.'
-  };
+  const posts = getPosts().slice(0, 3);
 
-  const cards = [
+  const paths = [
     {
-      title: 'The Word',
-      invitation: 'Walk in the land of Scripture. Form your imagination.',
-      href: withBase('/the-word'),
-      image: withBase('/images/the-word-threshing-floor.png'),
-      imageAlt: 'A threshing floor where the Word separates wheat from chaff.'
+      title: 'Read',
+      text: 'Short pieces on how to think and live as followers of Jesus, one idea at a time.',
+      href: '/writing'
     },
     {
-      title: 'The Household',
-      invitation: 'Tend the oikonomia. Steward what you have been given.',
-      href: withBase('/the-household'),
-      image: withBase('/images/the-household-table.png'),
-      imageAlt: 'A covenant household table set beneath the hearth and vine.'
+      title: 'Walk',
+      text: 'The Atlas is a slower path through Scripture, the household, and shared life.',
+      href: '/atlas'
     },
     {
-      title: 'The Compact',
-      invitation: 'Enter covenant with your neighbors. Order your common life.',
-      href: withBase('/the-compact'),
-      image: withBase('/images/the-compact-gate-tower.png'),
-      imageAlt: 'A stone city gate and round water tower opening onto the commons.'
+      title: 'Gather',
+      text: 'Sit at a table with others, or come to the room at the front of our butcher shop.',
+      href: '/gather'
     }
   ];
-
-  let heroVisible = false;
-  let visible = [false, false, false];
-
-  onMount(() => {
-    setTimeout(() => {
-      heroVisible = true;
-    }, 100);
-    cards.forEach((_, i) => {
-      setTimeout(() => {
-        visible[i] = true;
-      }, 400 + i * 200);
-    });
-  });
 </script>
 
-<div class="min-h-screen bg-parchment flex flex-col items-center justify-center px-6 py-16">
-  <div class="w-full max-w-5xl mx-auto">
-    <figure
-      class="mb-10 overflow-hidden rounded-sm border border-ochre/30 shadow-sm"
-      style="opacity: {heroVisible ? 1 : 0}; transform: translateY({heroVisible ? 0 : 12}px); transition: opacity 0.9s ease, transform 0.9s ease;"
-    >
-      <img src={hero.src} alt={hero.alt} class="block w-full object-cover" loading="eager" />
-    </figure>
+<svelte:head>
+  <title>{site.name}: {site.tagline}</title>
+</svelte:head>
 
-    <p class="text-center text-slate-covenant text-lg italic mb-12">
-      A covenantal atlas for formation in imagination, household, and public life.
-    </p>
+<SiteHeader />
 
-    <div class="flex flex-col lg:grid lg:grid-cols-3 gap-6">
-      {#each cards as card, i}
+<main class="mx-auto max-w-3xl px-6 py-16">
+  <h1 class="font-serif-display text-4xl font-bold leading-tight text-charcoal">{site.name}</h1>
+  <p class="mt-2 text-xl italic text-slate-covenant">{site.tagline}</p>
+
+  <p class="mt-8 text-lg leading-relaxed">
+    I'm Brandon O'Shields. I'm a plumber and a farmer, and I teach on how to think and live more
+    covenantally as a follower of Jesus. Covenantal means we live in bonds God has made: with him,
+    with our households, and with our neighbors. The teaching is philosophical in places and
+    practical always.
+  </p>
+  <p class="mt-4 text-base text-slate-covenant">
+    The teaching on this site is mine and says what I believe. The Aletheia Study Center is also a
+    room, and the room is open to any neighbor. <a href={withBase('/the-room')}>Read about the room.</a>
+  </p>
+
+  <section class="mt-14">
+    <h2 class="font-serif-display text-2xl font-semibold text-charcoal">Start here</h2>
+    <div class="mt-5 grid gap-5 sm:grid-cols-3">
+      {#each paths as p}
         <a
-          href={card.href}
-          class="block overflow-hidden bg-white/60 backdrop-blur-sm rounded-sm border-l-4 border-ochre no-underline hover:bg-white/80 transition-colors duration-300"
-          style="opacity: {visible[i] ? 1 : 0}; transform: translateY({visible[i] ? 0 : 12}px); transition: opacity 0.6s ease, transform 0.6s ease;"
+          href={withBase(p.href)}
+          class="block rounded-sm border-l-4 border-ochre bg-white/60 p-5 no-underline transition-colors hover:bg-white/80"
         >
-          <img
-            src={card.image}
-            alt={card.imageAlt}
-            class="block aspect-square w-full object-cover"
-            loading="lazy"
-          />
-          <div class="p-6">
-            <h2 class="font-serif-display text-2xl font-bold text-charcoal">{card.title}</h2>
-            <p class="text-slate-covenant text-base mt-2">{card.invitation}</p>
-          </div>
+          <h3 class="font-serif-display text-xl font-bold text-charcoal">{p.title}</h3>
+          <p class="mt-2 text-base text-slate-covenant">{p.text}</p>
         </a>
       {/each}
     </div>
-  </div>
+  </section>
 
-  <footer class="mt-16 text-sm text-slate-covenant text-center">
-    <a
-      href={withBase('/what-we-believe')}
-      class="text-slate-covenant no-underline transition-colors duration-300 hover:text-charcoal"
-    >
-      What we believe
-    </a>
-    <span class="mx-2 text-ochre/50">·</span>
-    <a
-      href={withBase('/about')}
-      class="text-slate-covenant no-underline transition-colors duration-300 hover:text-charcoal"
-    >
-      About the author
-    </a>
-    <span class="mx-2 text-ochre/50">·</span>
-    <a
-      href={withBase('/the-word/living-the-covenant/a-lament')}
-      class="text-slate-covenant no-underline transition-colors duration-300 hover:text-charcoal"
-    >
-      Read A Lament
-    </a>
-    <span class="mx-2 text-ochre/50">·</span>
-    Covenantal Architecture 2.0 — no accounts, no tracking, no backend.
-  </footer>
-</div>
+  <section class="mt-14">
+    <h2 class="font-serif-display text-2xl font-semibold text-charcoal">Latest writing</h2>
+    {#if posts.length}
+      <ul class="mt-5 space-y-6">
+        {#each posts as post}
+          <li>
+            <a href={withBase(`/writing/${post.slug}`)} class="no-underline">
+              <span class="font-serif-display text-xl font-semibold text-charcoal hover:text-ochre">
+                {post.title}
+              </span>
+            </a>
+            <p class="text-sm text-slate-covenant">{formatDate(post.date)}</p>
+            {#if post.summary}<p class="mt-1 text-base">{post.summary}</p>{/if}
+          </li>
+        {/each}
+      </ul>
+      <p class="mt-6 text-base"><a href={withBase('/writing')}>All writing →</a></p>
+    {:else}
+      <p class="mt-4 text-base text-slate-covenant">The first pieces are on their way.</p>
+    {/if}
+  </section>
+
+  <div class="mt-14"><NewsletterSignup /></div>
+
+  <p class="mt-10 text-sm text-slate-covenant">
+    Start with <a href={withBase('/what-we-believe')}>what I believe</a>, or read
+    <a href={withBase('/about')}>about me</a>.
+  </p>
+</main>
+
+<SiteFooter />

@@ -43,14 +43,16 @@ Restructured into six movements (see `docs/WORD_REDESIGN.md`). The former Diagno
 | `/the-word/knowing-your-own-way/the-examination` | `content/data/knowing_your_own_way.json` | The Examination | tool |
 | `/the-word/the-streams-of-the-traditions` | `05_the_streams_of_the_traditions/README.md` | The Streams of the Traditions | content-page |
 | `/the-word/the-streams-of-the-traditions/the-traditions` | `05_the_streams_of_the_traditions/THE_TRADITIONS.md` | The Traditions | content-page |
-| `/the-word/the-streams-of-the-traditions/the-household-covenant-tradition` | `05_the_streams_of_the_traditions/THE_HOUSEHOLD_COVENANT_TRADITION.md` | The Household-Covenant Tradition | content-page |
+| `/the-word/the-streams-of-the-traditions/the-household-covenant-tradition` | `05_the_streams_of_the_traditions/THE_HOUSEHOLD_COVENANT_TRADITION.md` | Where I Stand | content-page |
 | `/the-word/the-streams-of-the-traditions/explore` | `content/data/streams.json` | Explore the Streams | tool |
 | `/the-word/living-the-covenant` | `06_living_the_covenant/README.md` | Living the Covenant | content-page |
 | `/the-word/living-the-covenant/reformation-pathway` | `06_living_the_covenant/reformation_pathway.md` | Re-formation Pathway | content-page |
+| `/the-word/living-the-covenant/the-five-questions` | `06_living_the_covenant/THE_FIVE_QUESTIONS.md` | The Five Questions | content-page |
 | `/the-word/living-the-covenant/a-lament` | `06_living_the_covenant/A_LAMENT.md` | A Lament | content-page |
 | `/the-word/living-the-covenant/lifted-up` | `06_living_the_covenant/LIFTED_UP.md` | Lifted Up | content-page |
 | `/the-word/living-the-covenant/sin-sacrifice-and-righteousness` | `06_living_the_covenant/SIN_SACRIFICE_AND_RIGHTEOUSNESS.md` | Sin, Sacrifice, and Righteousness | content-page |
 | `/the-word/living-the-covenant/covenantal-worship` | `06_living_the_covenant/COVENANTAL_WORSHIP.md` | Covenantal Worship | content-page |
+| `/the-word/living-the-covenant/hope-in-the-risen-christ` | `06_living_the_covenant/HOPE_IN_THE_RISEN_CHRIST.md` | Hope in the Risen Christ | content-page |
 | `/the-word/living-the-covenant/come-to-the-table/**` | `06_living_the_covenant/come_to_the_table/*` | Come to the Table | content-page (subtree retained from former Formation) |
 | `/the-word/living-the-covenant/harvest-and-hymn/**` | `06_living_the_covenant/harvest_and_hymn/*` | Harvest & Hymn | content-page (subtree retained from former Formation) |
 
@@ -89,6 +91,7 @@ Restructured into six movements (see `docs/WORD_REDESIGN.md`). The former Diagno
 | `/the-word/walking-the-text/to-see` | `modules/01_the_word/03_walking_the_text/TO_SEE.md` | To See | content-page |
 | `/the-word/walking-the-text/the-two-and-the-one` | `modules/01_the_word/03_walking_the_text/THE_TWO_AND_THE_ONE.md` | The Two and the One | content-page |
 | `/the-word/walking-the-text/the-sacred-and-the-secular` | `modules/01_the_word/03_walking_the_text/THE_SACRED_AND_THE_SECULAR.md` | The Sacred and the Secular | content-page |
+| `/the-word/walking-the-text/how-we-read-the-law` | `modules/01_the_word/03_walking_the_text/HOW_WE_READ_THE_LAW.md` | How We Read the Law | content-page |
 | `/the-household/the-household-hollowed` | `modules/02_the_household/THE_HOUSEHOLD_HOLLOWED.md` | The Household Hollowed | content-page |
 | `/the-household/the-ordered-household` | `modules/02_the_household/THE_ORDERED_HOUSEHOLD.md` | The Ordered Household | content-page |
 | `/the-household/singleness-and-oikonomia` | `modules/02_the_household/SINGLENESS_AND_OIKONOMIA.md` | Singleness and Oikonomia | content-page |

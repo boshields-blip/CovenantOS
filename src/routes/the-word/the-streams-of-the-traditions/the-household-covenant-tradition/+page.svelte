@@ -4,7 +4,7 @@
 </script>
 
 <ContentLayout
-  title="The Household-Covenant Tradition"
+  title="Where I Stand"
   module="The Word"
   moduleHref="/the-word"
   prevHref="/the-word/the-streams-of-the-traditions/the-traditions"

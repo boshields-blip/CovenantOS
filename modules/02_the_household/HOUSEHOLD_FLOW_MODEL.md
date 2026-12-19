@@ -94,3 +94,7 @@ The household model begins before purchase and continues after use, because its 
 In the Piedmont of South Carolina, this cycle has a recognizable texture: spring planting, summer tending, hay cutting windows, fall harvest and preservation, winter mending and planning. A household with pasture, animals, and a kitchen garden can practice this flow while still participating in local market exchange and neighbor care.
 
 Formation happens in the doing.
+
+## Where Christ is in this
+
+A diagram like this can make a household sound like a machine to run well. It isn't. Every stage of the flow is a place to receive from God and give thanks: the seed, the weather, the work of the hands, the table. Jesus is the one "in whom all things hold together" (Colossians 1:17), and he is the one who blessed bread and shared it. When the flow runs well, I'm grateful. When it breaks, it breaks in a world he is already redeeming, and he doesn't ask me to carry it as if everything depended on me.

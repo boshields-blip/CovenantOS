@@ -10,6 +10,10 @@ The Word is the doorway into a way of seeing — Hebraic, covenantal, whole. Mos
 
 There is nothing to sign up for here. No account, no login, no forum to check. That isn't a technical detail — it's the whole point. This is words to read and sit with, the way you'd sit with a good book or a long conversation, not a platform to join.
 
+## The plumb line
+
+Before the six movements, one thing needs saying. On a jobsite, a plumb line is a weight hanging on a string. It hangs true because of gravity, whatever anyone thinks, and everything else is measured against it. For me, Christ is the plumb line. Scripture is how I come to know him and how I'm measured by him. The movements below teach us to read Scripture well, in its own world, so that we hear him and not our own voices. You can read what I believe in full on [What I Believe](/what-we-believe).
+
 ---
 
 ## The three pillars

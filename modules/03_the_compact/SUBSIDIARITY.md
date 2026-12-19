@@ -2,6 +2,8 @@
 
 ---
 
+In plain words: let the people closest to a problem handle it, and let the bigger body help only when they can't.
+
 Subsidiarity is the principle that decisions and authority should rest at the lowest competent level — closest to the people affected. What can be done at the household level should not be done at the community level. What can be done at the community level should not be done at the regional level. What can be done at the regional level should not be done by the civil state.
 
 This is covenantal, not merely a principle of political efficiency — it reflects the way God ordered authority in Israel, and the shape of faithful life for any people who seek to walk in that pattern.

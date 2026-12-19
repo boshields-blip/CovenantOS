@@ -1,16 +1,16 @@
-# The Household-Covenant Tradition
+# Where I Stand: The Household-Covenant Tradition
 
 ---
 
-> This is the stream Covenantal Architecture reads from, named here and held to the same gifts-first, blind-spots-second standard as every other tradition — the way a plumber naming his own toolbox isn't a claim that other men's tools are inferior. It's a disclosure, not a boast, so that when you notice a slant in how Covenantal Architecture reads a passage, you have somewhere to trace it back to. What it stands on is not a lens: see [What We Believe](/what-we-believe) for the Trinity, the gospel, and our hope, stated plainly and shared across every tradition named below.
+> This is the stream I read from. I'm naming it so you can see where my reading leans and weigh it for yourself. A plumber naming his own toolbox isn't saying other men's tools are worse. What I believe about Jesus, the gospel, and our hope is on [What I Believe](/what-we-believe). Those convictions sit underneath this stream and don't depend on it.
 
 ## Where this comes from
 
-Honesty requires that we locate ourselves. Covenantal Architecture is not written from a neutral vantage above the traditions; it is written from within one. Naming it is not a claim to be the true or final stream — it is the opposite. It is an invitation for you to see the lens clearly, account for it, and weigh it as you would any other.
+I don't write from above the traditions. I write from inside one, and from a particular place in it: a plumber and farmer in the Carolina Piedmont who has been shaped by a lot of streams and learned from more of them than I can name. I don't claim this one is the true or final stream. I hold it as the place I'm standing, and I'd rather you could see that than guess at it.
 
 ## Center of gravity
 
-The Household-Covenant tradition sees the **household as the primary arena of discipleship**, the **table as the center of communal life**, and **covenant as the architecture of reality**. It mirrors the early church's pattern: devoted to the apostles' teaching, breaking bread house to house, holding all things in common, glad and generous hearts (Acts 2:42–47). It is Hebraic in worldview, covenantal in theology, agrarian and land-aware, table-oriented, post-denominational, deeply evangelical in its love of Scripture, and ancient in its imagination — shaped by covenant theology, the world of the Ancient Near East, and the recovery of *oikonomia*, the ordering of the household.
+The Household-Covenant tradition sees the **household as the primary arena of discipleship**, the **table as the center of communal life**, and **covenant as the architecture of reality**. It mirrors the early church's pattern: devoted to the apostles' teaching, breaking bread house to house, holding all things in common, glad and generous hearts (Acts 2:42–47). It is Hebraic in its roots, covenantal in theology, agrarian and land-aware, table-oriented, and evangelical in its love of Scripture, and it reaches back to the early church for its imagination — shaped by covenant theology, the world of the Ancient Near East, and the recovery of *oikonomia*, the ordering of the household. At the center is Christ, the plumb line, and the household is where we learn to be measured by him.
 
 ## Core convictions
 
@@ -19,7 +19,7 @@ The Household-Covenant tradition sees the **household as the primary arena of di
 - **Table fellowship as the center of ministry** — gathering around tables, with believers and unbelievers alike, is where Scripture is discussed, strangers become neighbors, covenant is remembered, and hospitality becomes witness.
 - **Responsibility for one's household** — men and women called to lead their households in Scripture, prayer, work, and hospitality, and to form children in covenant identity. Covenantal responsibility rooted in love and service, not authoritarianism.
 - **Honor for other households** — respecting boundaries, blessing work, supporting needs, and sharing life; each household a micro-image of God's covenant family. A community of households, not a collection of isolated individuals.
-- **Adoption into the household of God** — salvation understood not primarily as legal transaction or private decision but as adoption into God's family (Ephesians 1:5; Romans 8:15): becoming sons and daughters, brothers and sisters, "members of the household of God" (Ephesians 2:19).
+- **Adoption into the household of God** — salvation seen as grace through faith that brings us into God's family, not only as a legal verdict or a private decision: adoption into God's family (Ephesians 1:5; Romans 8:15): becoming sons and daughters, brothers and sisters, "members of the household of God" (Ephesians 2:19).
 
 ## Two paths in
 
