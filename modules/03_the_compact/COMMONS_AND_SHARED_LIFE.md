@@ -89,3 +89,7 @@ The commons is not state ownership or collective management. Persons retain prop
 Collectivism absorbs the household into the collective. The commons *serves* the household by making the community that households need to flourish. This is the distinction that subsidiarity protects. See [Subsidiarity](/the-compact/subsidiarity) for how the levels interact.
 
 The covenant spirit in which the commons is held is described throughout this pillar — beginning with [Covenant vs. Contract](/the-compact/covenant-vs-contract). Subsidiarity determines which level governs which commons. Covenant determines the spirit in which it is held. The commons is the visible form of both working together in daily life.
+
+## Where Christ is in this
+
+The early church held things in common because the risen Christ had made them one household (Acts 2:42–47; 4:32). Nobody organized it into a program first. I don't think we can build a commons by trying harder either. It grows where people are already united to Jesus and to one another, and where we can stay honest about our own selfishness. Where our sharing falls short, the answer is to go back to him, not to give up on each other.

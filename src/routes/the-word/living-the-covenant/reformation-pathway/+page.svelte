@@ -9,8 +9,8 @@
   moduleHref="/the-word"
   prevHref="/the-word/living-the-covenant"
   prevLabel="Living the Covenant"
-  nextHref="/the-word/living-the-covenant/a-lament"
-  nextLabel="A Lament"
+  nextHref="/the-word/living-the-covenant/the-five-questions"
+  nextLabel="The Five Questions"
 >
   <Content />
 </ContentLayout>

@@ -26,7 +26,7 @@ To read relationally is to stop asking only "what does this mean for me?" and to
 
 ## Embodied, not disembodied
 
-Later Western thought inherited a habit of splitting the person into a lower body and a higher soul, and treating the spiritual life as an escape upward, away from flesh, labor, and place. The Hebrew mind has no such split. The human being is a living body, animated by the breath of God — *nephesh*, often translated "soul," really means a living, breathing, hungering creature. You do not *have* a body; you *are* a body, given life by God.
+Later Western thought inherited a habit of splitting the person into a lower body and a higher soul, and treating the spiritual life as an escape upward, away from flesh, labor, and place. The Hebrew mind has no such split. The human being is a living body, animated by the breath of God — *nephesh*, often translated "soul," really means a living, breathing, hungering creature. You are not a spirit trapped inside a body. You are a living body, given life by God.
 
 So the spiritual life is not an escape from ordinary creaturely existence. It happens *in* it. Worship is embodied — bending, eating, resting, singing, working. Holiness is worked out in what you do with your hands, your food, your money, your Sabbath, your bed, your fields. The most spiritual thing in the Hebrew world is often the most physical: a shared meal, a kept promise, a rested field, a welcomed stranger.
 

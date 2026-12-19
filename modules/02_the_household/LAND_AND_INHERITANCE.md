@@ -74,3 +74,7 @@ The opportunity is not to idolize region, but to practice covenant fidelity in a
 - What practices are restoring or depleting it?
 - What inheritance are you preparing to pass on?
 - What must change now for your grandchildren to bless God on the same ground?
+
+## Where Christ is in this
+
+The land is the Lord's (Leviticus 25:23), and our share in it is on loan. The inheritance that finally matters is the one Peter describes as "imperishable, undefiled, and unfading, kept in heaven for you" (1 Peter 1:4), and it is held for us in Christ. That frees me to be a faithful caretaker of a piece of ground without treating it as the thing I live for. It also means that the best thing I can leave my children is the faith that was handed to me.

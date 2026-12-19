@@ -7,8 +7,8 @@
   title="A Lament"
   module="The Word"
   moduleHref="/the-word/living-the-covenant"
-  prevHref="/the-word/living-the-covenant/reformation-pathway"
-  prevLabel="Re-formation Pathway"
+  prevHref="/the-word/living-the-covenant/the-five-questions"
+  prevLabel="The Five Questions"
   nextHref="/the-word/living-the-covenant/lifted-up"
   nextLabel="Lifted Up"
 >

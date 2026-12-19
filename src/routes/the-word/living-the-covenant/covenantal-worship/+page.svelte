@@ -9,8 +9,8 @@
   moduleHref="/the-word/living-the-covenant"
   prevHref="/the-word/living-the-covenant/sin-sacrifice-and-righteousness"
   prevLabel="Sin, Sacrifice, and Righteousness"
-  nextHref="/the-word/living-the-covenant/come-to-the-table"
-  nextLabel="Come to the Table"
+  nextHref="/the-word/living-the-covenant/hope-in-the-risen-christ"
+  nextLabel="Hope in the Risen Christ"
 >
   <Content />
 </ContentLayout>

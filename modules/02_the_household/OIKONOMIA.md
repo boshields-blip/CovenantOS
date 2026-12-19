@@ -81,6 +81,10 @@ That is why *oikonomia* recovery belongs inside a Hebraic frame:
 
 In covenantal thought, household stewardship is not domestic minimalism. It is participation in God's ordering of life.
 
+## Where Christ is in this
+
+A steward doesn't earn the house. The master gives it, and the steward is trusted with it. Paul calls himself a steward of the mysteries of God (1 Corinthians 4:1–2), and Jesus told stories about servants who were handed something to look after (Matthew 25:14–30). I don't order my household to win God's approval. I do it because grace has already made me part of his. Faithful ordering is the response to that, and where I fail at it, I come back to the one who is patient with stewards.
+
 ## See also
 
 - [Covenantal Philosophy](/the-word/the-land-of-the-text) — the theological frame within which oikonomia sits
